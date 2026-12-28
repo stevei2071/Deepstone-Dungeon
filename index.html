@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The first sword · Deepstone Dungeon Devlog</title>
+<title>Deepstone Dungeon Devlog · From five levels to fifteen floors</title>
 <meta name="description" content="Inside the next Deepstone Dungeon update. Brask hands out the first blade, four arrivals change, and co-op testing is next.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#130f20;color:#e6dfed;font:18px/1.65 system-ui,sans-serif}
@@ -13,10 +13,16 @@ h1{font-size:clamp(45px,8vw,82px);margin:16px 0 28px}h2{font-size:34px;margin:48
 .intro{color:#dac1ff;font:italic 25px/1.45 Georgia,serif}
 aside{border-left:3px solid #c489ff;padding-left:22px;margin:32px 0}li{margin:12px 0}ul{padding-left:22px}li::marker{color:#ffcb74}
 footer{border-top:1px solid #574365;font-size:14px}a{text-underline-offset:4px}
+#archive{margin-top:4rem;border-top:2px solid #c489ff;padding-top:2rem}
+#archive h2{margin-top:12px;font-size:clamp(36px,6vw,58px)}
+#archive section{margin-top:2rem;border-top:1px solid #574365;padding-top:1.5rem}
+h3{font:700 30px/1.15 Georgia,serif;color:#fff3db;margin:8px 0 16px}
+nav a{display:inline-block;padding:8px 0}section,article{scroll-margin-top:1rem}
 </style></head>
 <body id="top"><header>Deepstone Dungeon <small>Devlog</small></header>
 <main><img src="minecart.jpg" width="1920" height="1080" alt="A young adventurer rides a minecart past violet crystals while a fiend peeks over the rocks.">
-<article><small>1.1 in development &nbsp; / &nbsp; </small><time datetime="2026-12-27">Dec 27, 2026</time>
+<article id="latest"><nav aria-label="Devlog"><a href="#archive">Earlier entries · December 9–27 ↓</a></nav>
+<small>1.1 in development &nbsp; / &nbsp; </small><time datetime="2026-12-27">Dec 27, 2026</time>
 <h1>The first sword</h1>
 <p class="intro">Why would Brask give you a sword if you’re already carrying one?</p>
 <p>One of our first playtesters asked that question. In the next build you’ll arrive in Glowmere empty-handed. Talk to Brask to arm your party. As you descend, watch your blade change shape and color with each upgrade.</p>
@@ -31,4 +37,41 @@ footer{border-top:1px solid #574365;font-size:14px}a{text-underline-offset:4px}
 <p>We’re getting ready to test with two to four players. Here’s what we’d love to hear from your group.</p>
 <ul><li>When one player talks to Brask, can everyone swing right away?</li><li>Does changing your camera affect a teammate’s view?</li><li>When you split up to pick Glowcaps and fight fiends, do your quest counts agree?</li><li>Which fight felt toughest, and what could you see just before you went down?</li></ul>
 <p>When sharing feedback, include your party size, floor and camera view. A screenshot helps us find the exact spot.</p>
+<section id="archive" aria-labelledby="archive-title">
+<small>From the workshop &nbsp; / &nbsp; December 2026</small>
+<h2 id="archive-title">Before the first sword</h2>
+<p class="intro">Five levels, folded paper and a race to the exit. That was the first sketch of Deepstone Dungeon.</p>
+<p>These entries look back at the original design draft, build notes and playtest reports. The dates mark the work they describe.</p>
+<nav aria-label="Earlier entries"><a href="#paper">The sketch</a> · <a href="#felt">Felt heroes</a> · <a href="#cart">The cart</a> · <a href="#depths">15 floors</a> · <a href="#village">Glowmere</a> · <a href="#test">First release</a></nav>
+<section id="paper"><time datetime="2026-12-09">December 9</time>
+<h3>Golden hour, underground</h3>
+<p>The first design document asked for two things that sound tricky to put in the same picture. It wanted a mine deep enough for stairs to disappear into darkness, and a clear sky with distant landmarks catching the sun.</p>
+<p>The proposed solution was a chain of caverns. Crystals, hanging lanterns and forge fires could catch your eye across a room the way sunlight picks out a landmark outdoors. The early art brief called for folded paper and card. Players would keep their own outfits.</p>
+<p>The draft imagined two to four friends tackling five quests across five levels. The build plan made room for a solo adventurer and put 30 minutes on the clock. That first evening the title screen and HUD appeared, but the playtest stalled in the lobby. Our first obstacle was getting a conversation started.</p></section>
+<section id="felt"><time datetime="2026-12-10">December 10–14</time>
+<h3>Learning to swing a felt sword</h3>
+<p>The handmade look survived, but the material changed. A felt hero prototype arrived on the 10th. By the 13th, Cave Fiends, Shard Spitters and Brutes had little felt bodies of their own. Then came the Warden.</p>
+<p>One early fight had a peculiar rhythm. The first click swung the sword. The next clicks still hurt the fiend, but the hero looked like they’d stopped fighting. The attack animation needed to rewind between swings. Enemy health bars gave players a second way to tell whether a hit landed.</p>
+<p>Healing changed too. A glowing green mushroom on the ground could restore health as you crossed it. That meant you could steer toward a heal in the middle of a fight without opening a menu.</p></section>
+<section id="cart"><time datetime="2026-12-15">December 15–18</time>
+<h3>Three gears out of four</h3>
+<p>In the Rail Shafts, the job was to gather four missing gears, get the machinery working and board the cart. On December 17, one run ended with three gears in hand and two Brutes still in the fight. The decision that night was to keep the difficulty.</p>
+<p>Getting to the cart and finding no way to board was another matter. The interaction prompt could fail to appear, so the team reworked boarding. The cart also got a separate scene for the moment it was ready. Finding the last gear and leaving the floor were finally two distinct beats.</p></section>
+<section id="depths"><time datetime="2026-12-19">December 19–20</time>
+<h3>Five levels become fifteen floors</h3>
+<p>An automated playtest in the old Slag Tunnels recorded 15 deaths in 19 minutes. Enemies kept gathering at the arrival point. The tester barely saw the room beyond it. Giving players a chance to get their bearings became part of designing an entrance.</p>
+<p>Meanwhile, the five original destinations became five depths, each with three floors. The overall countdown came out. Each floor could have its own pace.</p>
+<aside>Take the first descent. Fight through the landing in Glimmer Steps. Slow down in the Echo Galleries and remember the colors. Then relight the dark crystals in the Crystal Galleries while watching for the Brute.</aside>
+<p>That change gave us a new design question for every cart ride. What will players do differently when they step off?</p></section>
+<section id="village"><time datetime="2026-12-21">December 20–24</time>
+<h3>A village worth leaving the mine for</h3>
+<p>That golden light from the original sketch found a home above ground. Glowmere got a dusk sky, a village camera and an opening sequence. Brask had work for the party before the first descent, with fiends at the Old Adit and mushrooms in Glowcap Grove.</p>
+<p>Down in the Root Cellars, a playtester noticed a key hovering above a crate that still looked shut. The instructions called the crates locked. The clue became much more concrete. Look beside the barrels. The revised design gives searched crates a raised lid and puts the key in the party HUD.</p></section>
+<section id="test"><time datetime="2026-12-26">December 26–27</time>
+<h3>What players heard first</h3>
+<p>Brask finally had a voice, but the music was winning. The village score now fades for his opening briefing. In a short audio check on the 26th, his first two sentences came through clearly.</p>
+<p>In a solo run that day, the hero beat two fiends, earned 10 XP and fell. Back at the lamp, both defeats and the XP were still there. The route back was lit, although the camera pointed the wrong way.</p>
+<p>Then the first unlisted release reached players. One question brought us right back to Brask. If you already have a sword, what exactly is he giving you?</p>
+<a href="#latest">Read the 1.1 entry ↑</a></section>
+</section>
 </article></main><footer>Deepstone Dungeon <a href="#top">Back to top ↑</a></footer></body></html>
