@@ -18,6 +18,20 @@ footer{border-top:1px solid #574365;font-size:14px}a{text-underline-offset:4px}
 #archive section{margin-top:2rem;border-top:1px solid #574365;padding-top:1.5rem}
 h3{font:700 30px/1.15 Georgia,serif;color:#fff3db;margin:8px 0 16px}
 nav a{display:inline-block;padding:8px 0}section,article{scroll-margin-top:1rem}
+figure{margin:28px 0 34px}
+figure img,video{width:100%;display:block;max-height:none;height:auto;border-radius:10px;background:#090612;box-shadow:0 0 0 1px #50405e}
+figure a{display:block;position:relative}
+figure a:hover img,figure a:focus-visible img{outline:2px solid #ffcb74}
+figure a span{position:absolute;bottom:9px;left:9px;padding:4px 8px;border-radius:5px;background:#100b1feb;color:#fff3db;font-size:11px}
+figcaption{margin-top:12px;color:#cfc3db;font-size:15px;line-height:1.5}
+figcaption a{display:inline-block;margin-top:6px;letter-spacing:.05em;font-size:12px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pair a img{aspect-ratio:16/9;object-fit:contain}
+.wide{width:min(920px,94vw);margin-left:calc(50% - min(460px,47vw))}
+.film{aspect-ratio:16/9}
+#adit video{aspect-ratio:1280/688}
+#crystals video{aspect-ratio:1280/562}
+@media(max-width:600px){.pair{grid-template-columns:1fr}.wide{width:calc(100% + 16px);margin-left:-8px}figure{margin-block:22px}figcaption{padding-inline:5px}}
 </style></head>
 <body id="top"><header>Deepstone Dungeon <small>Devlog</small></header>
 <main><img src="minecart.jpg" width="1920" height="1080" alt="A young adventurer rides a minecart past violet crystals while a fiend peeks over the rocks.">
@@ -25,8 +39,10 @@ nav a{display:inline-block;padding:8px 0}section,article{scroll-margin-top:1rem}
 <small>1.1 in development &nbsp; / &nbsp; </small><time datetime="2026-12-27">Dec 27, 2026</time>
 <h1>The first sword</h1>
 <p class="intro">Why would Brask give you a sword if you’re already carrying one?</p>
+<figure class="wide" id="highlights"><video class="film" controls playsinline preload="none" poster="media/highlights.jpg" aria-label="Deepstone Dungeon gameplay highlights" aria-describedby="highlights-caption" src="media/highlights.mp4"></video><figcaption id="highlights-caption">From a lantern-lit cottage to the crystal chamber, with Brask, a minecart and a swarm of Cave Fiends along the way. Footage from the first release build-up.<br><a href="media/highlights.mp4">Open video · 0:18 · Silent MP4</a></figcaption></figure>
 <p>One of our first playtesters asked that question. In the next build you’ll arrive in Glowmere empty-handed. Talk to Brask to arm your party. As you descend, watch your blade change shape and color with each upgrade.</p>
 <p>We also went back to the very first fight. Players had reported that the sword sometimes only started swinging after they died. In our solo retest, the first swing worked and holding attack chained four swings. Next we want to see that happen for everyone in a party.</p>
+<figure class="study"><a href="media/blades.png"><img loading="lazy" decoding="async" src="media/blades.png" width="1440" height="1152" alt="Six character renders showing empty hands and five blade upgrades"></a><figcaption>The 1.1 armory study. Follow the blade from the short gray starter sword to the gold tip of the final upgrade.</figcaption></figure>
 <h2>What the camera missed</h2>
 <p>Players wanted to see more of the dungeon. We added a wider overhead view, plus medium and close options. Then we checked the entrance to each of the 15 floors.</p>
 <p>At the Warden’s door we could see our health ticking down, but an arch hid the hero. We moved the arrival points in Glimmer Steps, Chimney Row, Slag Run and Deepstone Heart. On the second pass, the hero was visible at all four entrances.</p>
@@ -47,30 +63,39 @@ nav a{display:inline-block;padding:8px 0}section,article{scroll-margin-top:1rem}
 <h3>Golden hour, underground</h3>
 <p>The first design document asked for two things that sound tricky to put in the same picture. It wanted a mine deep enough for stairs to disappear into darkness, and a clear sky with distant landmarks catching the sun.</p>
 <p>The proposed solution was a chain of caverns. Crystals, hanging lanterns and forge fires could catch your eye across a room the way sunlight picks out a landmark outdoors. The early art brief called for folded paper and card. Players would keep their own outfits.</p>
+<figure class="wide"><div class="pair"><a href="media/blockout.png"><img loading="lazy" decoding="async" src="media/blockout.png" width="1280" height="720" alt="White walls divide three purple crystal positions in the early room layout"><span>Dec 9</span></a><a href="media/galleries.png"><img loading="lazy" decoding="async" src="media/galleries.png" width="1280" height="720" alt="A later view of the same corridors lined with stone and glowing crystals"><span>Dec 22</span></a></div><figcaption>Crystal Galleries, thirteen days apart. Follow the two long walls through both shots to see how the route survived the lighting and art passes.</figcaption></figure>
 <p>The draft imagined two to four friends tackling five quests across five levels. The build plan made room for a solo adventurer and put 30 minutes on the clock. That first evening the title screen and HUD appeared, but the playtest stalled in the lobby. Our first obstacle was getting a conversation started.</p></section>
 <section id="felt"><time datetime="2026-12-10">December 10–14</time>
 <h3>Learning to swing a felt sword</h3>
 <p>The handmade look survived, but the material changed. A felt hero prototype arrived on the 10th. By the 13th, Cave Fiends, Shard Spitters and Brutes had little felt bodies of their own. Then came the Warden.</p>
+<figure class="wide"><a href="media/brask.png"><img loading="lazy" decoding="async" src="media/brask.png" width="1280" height="720" alt="Brask wears a yellow helmet beside a pale crystal in Lantern Hall"></a><figcaption>An early look at Brask in Lantern Hall, before the village took shape.</figcaption></figure>
 <p>One early fight had a peculiar rhythm. The first click swung the sword. The next clicks still hurt the fiend, but the hero looked like they’d stopped fighting. The attack animation needed to rewind between swings. Enemy health bars gave players a second way to tell whether a hit landed.</p>
 <p>Healing changed too. A glowing green mushroom on the ground could restore health as you crossed it. That meant you could steer toward a heal in the middle of a fight without opening a menu.</p></section>
 <section id="cart"><time datetime="2026-12-15">December 15–18</time>
 <h3>Three gears out of four</h3>
 <p>In the Rail Shafts, the job was to gather four missing gears, get the machinery working and board the cart. On December 17, one run ended with three gears in hand and two Brutes still in the fight. The decision that night was to keep the difficulty.</p>
-<p>Getting to the cart and finding no way to board was another matter. The interaction prompt could fail to appear, so the team reworked boarding. The cart also got a separate scene for the moment it was ready. Finding the last gear and leaving the floor were finally two distinct beats.</p></section>
+<figure class="wide"><div class="pair"><a href="media/winch.png"><img loading="lazy" decoding="async" src="media/winch.png" width="1280" height="720" alt="The hero faces a row of gears at the winch"><span>The winch</span></a><a href="media/cart.png"><img loading="lazy" decoding="async" src="media/cart.png" width="1280" height="720" alt="A minecart glows orange on the track"><span>Ready to board</span></a></div><figcaption>Two frames from the December 17 sequence. The camera leaves the gears and settles on the cart, showing where to go next.</figcaption></figure>
+<p>Getting to the cart and finding no way to board was another matter. The interaction prompt could fail to appear, so the team reworked boarding. The cart also got a separate scene for the moment it was ready. Finding the last gear and leaving the floor were finally two distinct beats.</p>
+<figure class="wide"><a href="media/ride.png"><img loading="lazy" decoding="async" src="media/ride.png" width="1280" height="720" alt="The felt hero rides in a timber cart past a yellow crystal"></a><figcaption>A later ride test on the first descent. The hero is already aboard as the cart passes the crystal.</figcaption></figure>
+</section>
 <section id="depths"><time datetime="2026-12-19">December 19–20</time>
 <h3>Five levels become fifteen floors</h3>
 <p>An automated playtest in the old Slag Tunnels recorded 15 deaths in 19 minutes. Enemies kept gathering at the arrival point. The tester barely saw the room beyond it. Giving players a chance to get their bearings became part of designing an entrance.</p>
 <p>Meanwhile, the five original destinations became five depths, each with three floors. The overall countdown came out. Each floor could have its own pace.</p>
+<figure class="wide"><a href="media/echo.png"><img loading="lazy" decoding="async" src="media/echo.png" width="1280" height="720" alt="Four colored crystals surround a small stone platform in the Echo Galleries"></a><figcaption>The Echo Galleries. The pattern starts on the small central stone. The larger crystals are where you play it back.</figcaption></figure>
 <aside>Take the first descent. Fight through the landing in Glimmer Steps. Slow down in the Echo Galleries and remember the colors. Then relight the dark crystals in the Crystal Galleries while watching for the Brute.</aside>
+<figure class="wide" id="crystals"><video class="film" controls playsinline preload="none" poster="media/crystals.jpg" aria-label="Fighting fiends and exploring the crystal rooms" aria-describedby="crystals-caption" src="media/crystals.mp4"></video><figcaption id="crystals-caption">A cut from the early trailer. Watch the hero move from a fight beside the tracks to the colored crystals and a glowing pedestal.<br><a href="media/crystals.mp4">Open video · 0:06 · Silent MP4</a></figcaption></figure>
 <p>That change gave us a new design question for every cart ride. What will players do differently when they step off?</p></section>
 <section id="village"><time datetime="2026-12-21">December 20–24</time>
 <h3>A village worth leaving the mine for</h3>
 <p>That golden light from the original sketch found a home above ground. Glowmere got a dusk sky, a village camera and an opening sequence. Brask had work for the party before the first descent, with fiends at the Old Adit and mushrooms in Glowcap Grove.</p>
+<figure class="wide"><div class="pair"><a href="media/cottage.png"><img loading="lazy" decoding="async" src="media/cottage.png" width="1280" height="720" alt="A small cottage with a red door and white fence surrounded by firs"><span>Cottage</span></a><a href="media/square.png"><img loading="lazy" decoding="async" src="media/square.png" width="1280" height="720" alt="The village well faces Brask and the open mine entrance"><span>Village square</span></a></div><figcaption>Glowmere at dusk. The lit paths connect the cottages to the well and the mine entrance.</figcaption></figure>
 <p>Down in the Root Cellars, a playtester noticed a key hovering above a crate that still looked shut. The instructions called the crates locked. The clue became much more concrete. Look beside the barrels. The revised design gives searched crates a raised lid and puts the key in the party HUD.</p></section>
 <section id="test"><time datetime="2026-12-26">December 26–27</time>
 <h3>What players heard first</h3>
 <p>Brask finally had a voice, but the music was winning. The village score now fades for his opening briefing. In a short audio check on the 26th, his first two sentences came through clearly.</p>
 <p>In a solo run that day, the hero beat two fiends, earned 10 XP and fell. Back at the lamp, both defeats and the XP were still there. The route back was lit, although the camera pointed the wrong way.</p>
+<figure class="wide" id="adit"><video class="film" controls playsinline preload="none" poster="media/adit.jpg" aria-label="A continuous Old Adit combat playtest" aria-describedby="adit-caption" src="media/adit.mp4"></video><figcaption id="adit-caption">One uninterrupted Old Adit playtest clip. A pink projectile crosses the clearing before the hero closes in on the fiends among the trees.<br><a href="media/adit.mp4">Open video · 0:13 · Silent MP4</a></figcaption></figure>
 <p>Then the first unlisted release reached players. One question brought us right back to Brask. If you already have a sword, what exactly is he giving you?</p>
 <a href="#latest">Read the 1.1 entry ↑</a></section>
 </section>
